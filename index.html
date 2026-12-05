@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVIDIA Chips, DGX Supercomputers &amp; 2025–2026 Innovations | Global Info Ventures L&amp;D Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Covasant-Style Fixed Floating Navbar -->
+  <header class="kl-header">
+    <div class="nv-micro-bar"></div>
+    <nav class="kl-navbar" aria-label="Primary Navigation">
+      <a class="brand-link" href="#top">
+        <img class="brand-badge-icon" src="assets/giv_badge.svg" alt="Global Info Ventures Logo" />
+        <img class="chip-mark-icon" src="assets/nv_chip_mark.svg" alt="NVIDIA Silicon Icon" />
+        <span>GIV · NVIDIA Hardware Hub</span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-item" href="#overview">Overview</a>
+        <a class="nav-item" href="#all-chips">All Chips</a>
+        <a class="nav-item" href="#dgx-machines">DGX Machines</a>
+        <a class="nav-item" href="#innovations">Innovations</a>
+        <a class="nav-item" href="#verticals">Verticals</a>
+        <a class="nav-item" href="#finder">System Finder</a>
+        <button id="btn-mega" class="nav-item nav-mega-trigger" type="button">Quick Jump &#9662;</button>
+      </div>
+
+      <div class="nav-right-actions">
+        <button id="btn-mobile-menu" class="mobile-menu-btn" type="button" aria-label="Open navigation menu">&#9776; Menu</button>
+        <a class="nav-cta" href="#quiz">TRAINING QUIZ</a>
+      </div>
+
+      <!-- Covasant-Style Mega-Menu Dropdown -->
+      <div id="mega-panel" class="kl-navbar__panel hidden">
+        <div class="mega-col">
+          <h4>Silicon &amp; Chip Families</h4>
+          <a class="mega-link" href="#overview">Plain-English AI Factory Model</a>
+          <a class="mega-link" href="#all-chips">GPUs: Rubin, Blackwell, Hopper, Ampere</a>
+          <a class="mega-link" href="#all-chips">CPUs, Superchips &amp; BlueField DPUs</a>
+          <a class="mega-link" href="#all-chips">Networking, Jetson &amp; DRIVE Chips</a>
+        </div>
+        <div class="mega-col">
+          <h4>DGX Machines &amp; Systems</h4>
+          <a class="mega-link" href="#dgx-machines">DGX Spark &amp; DGX Station (Deskside)</a>
+          <a class="mega-link" href="#dgx-machines">DGX B200, B300 &amp; Rubin NVL8</a>
+          <a class="mega-link" href="#dgx-machines">GB200, GB300 &amp; Vera Rubin NVL72</a>
+          <a class="mega-link" href="#dgx-machines">Side-by-Side DGX Comparison Table</a>
+        </div>
+        <div class="mega-col">
+          <h4>2025–26 Innovations &amp; L&amp;D Lab</h4>
+          <a class="mega-link" href="#innovations">Vera Rubin &amp; Co-Packaged Photonics</a>
+          <a class="mega-link" href="#verticals">5 Market Platforms &amp; 16 Verticals</a>
+          <a class="mega-link" href="#finder">Interactive Machine Recommender</a>
+          <a class="mega-link" href="#quiz">Training Knowledge Check (8 Qs)</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Always-Visible Scrollable Mobile & Tablet Nav Tab Strip -->
+    <div class="mobile-nav-strip" aria-label="Mobile Navigation Tabs">
+      <a class="m-nav-pill active" href="#overview">Overview</a>
+      <a class="m-nav-pill" href="#all-chips">All Chips</a>
+      <a class="m-nav-pill" href="#dgx-machines">DGX Machines</a>
+      <a class="m-nav-pill" href="#innovations">Innovations</a>
+      <a class="m-nav-pill" href="#verticals">Verticals</a>
+      <a class="m-nav-pill" href="#finder">System Finder</a>
+      <a class="m-nav-pill" href="#faq">FAQ</a>
+      <a class="m-nav-pill" href="#quiz">Quiz</a>
+    </div>
+  </header>
+
+  <article id="top" class="blog-post">
+    <!-- Hero Editorial Stack -->
+    <div class="preheader">
+      <img src="assets/nv_chip_mark.svg" alt="NVIDIA Silicon Icon" style="width:20px;height:20px;border-radius:4px;" />
+      <span>GLOBAL INFO VENTURES · TRAINING &amp; DEVELOPMENT SPECIALIST EDITION</span>
+    </div>
+
+    <h1 class="blog-post__title">
+      Complete Visual Guide to NVIDIA Chips, DGX Supercomputers &amp; 2025–2026 Innovations — Built for Everyone to Understand
+    </h1>
+
+    <div class="blog-post__meta">
+      <div class="author-avatar">
+        <img src="assets/giv_badge.svg" alt="Global Info Ventures Training Desk" />
+      </div>
+      <div>
+        <div class="author-name">Training &amp; Development Desk · Global Info Ventures</div>
+        <div class="author-role">Official NVIDIA Product Photography · Beginner-to-Architect L&amp;D Reference Guide</div>
+      </div>
+    </div>
+
+    <!-- Covasant-Style Narration Audio Player (Web Speech Synthesis) -->
+    <div class="audio-player">
+      <div class="audio-left">
+        <button id="audio-btn" class="audio-play-btn" type="button" aria-label="Play audio brief">&#9654;</button>
+        <div class="audio-title" id="audio-status">Listen to L&amp;D Executive Brief: NVIDIA Chips, DGX Machines &amp; Vera Rubin Innovations</div>
+      </div>
+      <div class="audio-right">
+        <span>&#10022; Audio Brief</span>
+        <span id="audio-timer">01:45</span>
+      </div>
+    </div>
+
+    <!-- Full-Width Official Hardware Showcase Carousel -->
+    <div class="hero-artwork">
+      <img id="hero-slide-img" class="hero-slide-img" src="assets/dgx_vera_rubin_nvl72.jpg" alt="NVIDIA DGX Vera Rubin NVL72" />
+      <div class="hero-overlay">
+        <div class="hero-top-bar">
+          <div class="hero-flag-badge">
+            <img src="assets/nv_chip_mark.svg" alt="NVIDIA" />
+            <span>Official NVIDIA Visual Archive · Click Image to Inspect</span>
+          </div>
+          <div class="hero-controls">
+            <button id="hero-zoom" class="hero-nav-btn" type="button">Zoom &#x26F6;</button>
+            <button id="hero-prev" class="hero-nav-btn" type="button">&larr; Prev</button>
+            <button id="hero-next" class="hero-nav-btn" type="button">Next &rarr;</button>
+          </div>
+        </div>
+        <div class="hero-bottom-bar">
+          <div class="hero-caption">
+            <h3 id="hero-slide-title">NVIDIA DGX Vera Rubin NVL72 — 3.6 Exaflops Rack-Scale AI Factory</h3>
+            <p id="hero-slide-desc">Six-chip extreme codesign uniting 72 Rubin GPUs, 36 Vera CPUs, NVLink 6, BlueField-4, ConnectX-9, and Spectrum-6 Ethernet.</p>
+          </div>
+          <div id="hero-thumbs" class="hero-thumbs"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tag-date-row">
+      <div class="tag-list">
+        <span class="tag-pill">Global Info Ventures L&amp;D</span>
+        <span class="tag-pill">All 7 Chip Families</span>
+        <span class="tag-pill">DGX Spark to Vera Rubin NVL72</span>
+        <span class="tag-pill">Official NVIDIA Imagery</span>
+        <span class="tag-pill">2025–2026 Innovations</span>
+      </div>
+      <div class="publish-date">Updated Dec 2026</div>
+    </div>
+
+    <!-- Covasant 2-Column Sticky TOC + Editorial Body -->
+    <div class="cvx-layout">
+      <!-- Sticky Left Rail TOC -->
+      <aside class="cvx-toc">
+        <div class="cvx-toc__label">ON THIS PAGE</div>
+        <ul class="cvx-toc__list" id="toc-list">
+          <li><a class="cvx-toc__link active" href="#overview">Executive Summary &amp; Mental Model</a></li>
+          <li><a class="cvx-toc__link" href="#all-chips">All Types of NVIDIA Chips</a></li>
+          <li><a class="cvx-toc__link" href="#dgx-machines">All NVIDIA DGX Machines</a></li>
+          <li><a class="cvx-toc__link" href="#innovations">2025–2026 Latest Innovations</a></li>
+          <li><a class="cvx-toc__link" href="#verticals">5 Platforms &amp; 16 Verticals</a></li>
+          <li><a class="cvx-toc__link" href="#finder">Interactive System Finder</a></li>
+          <li><a class="cvx-toc__link" href="#faq">Trainer &amp; Stakeholder FAQ</a></li>
+          <li><a class="cvx-toc__link" href="#quiz">L&amp;D Knowledge Check Quiz</a></li>
+        </ul>
+
+        <div class="share-row">
+          <button id="btn-copy-url" class="share-btn" type="button" title="Copy page link">&#128279;</button>
+          <a class="share-btn" href="https://www.nvidia.com/en-us/data-center/" target="_blank" rel="noopener noreferrer" title="NVIDIA Data Center">NV</a>
+          <a class="share-btn" href="https://www.nvidia.com/en-us/data-center/dgx-platform/" target="_blank" rel="noopener noreferrer" title="NVIDIA DGX Platform">DGX</a>
+        </div>
+      </aside>
+
+      <!-- Mobile Dropdown TOC -->
+      <div class="cvx-mtoc">
+        <select id="mobile-toc" aria-label="Jump to section">
+          <option value="#overview">Executive Summary &amp; Mental Model</option>
+          <option value="#all-chips">All Types of NVIDIA Chips</option>
+          <option value="#dgx-machines">All NVIDIA DGX Machines</option>
+          <option value="#innovations">2025–2026 Latest Innovations</option>
+          <option value="#verticals">5 Platforms &amp; 16 Verticals</option>
+          <option value="#finder">Interactive System Finder</option>
+          <option value="#faq">Trainer &amp; Stakeholder FAQ</option>
+          <option value="#quiz">L&amp;D Knowledge Check Quiz</option>
+        </select>
+      </div>
+
+      <!-- Main Editorial & Interactive Body -->
+      <div class="cvx-article">
+        <!-- Section 1: Overview & Mental Model -->
+        <section id="overview">
+          <h2>Executive Summary: Understanding the NVIDIA Stack in Plain English</h2>
+
+          <div class="cvb-answer">
+            <div class="cvb-answer__tag">Global Info Ventures · Training Brief</div>
+            <p>
+              NVIDIA is no longer just a graphics-card maker—it engineers complete <strong>"AI Factories."</strong> To make it easy for every trainee, manager, and engineer to follow: <strong>Chips</strong> (GPUs, CPUs, DPUs, Superchips) are the brains, <strong>Networking &amp; Photonics</strong> (NVLink, Spectrum-X, Quantum InfiniBand) are the ultra-fast highways connecting them, and <strong>DGX Machines</strong> (from the deskside <strong>DGX Spark</strong> to the 72-GPU liquid-cooled <strong>Vera Rubin NVL72</strong>) package everything into turnkey AI supercomputers.
+            </p>
+          </div>
+
+          <!-- Royal Navy Key Stats Band -->
+          <div class="cvb-stats">
+            <div class="cvb-stat">
+              <div class="cvb-stat__num">7</div>
+              <div class="cvb-stat__label">Distinct Silicon Families (GPU, CPU, Superchip, DPU, Switch, Edge, Client)</div>
+            </div>
+            <div class="cvb-stat">
+              <div class="cvb-stat__num">11</div>
+              <div class="cvb-stat__label">DGX Systems &amp; Generations (DGX-1 to Vera Rubin NVL72)</div>
+            </div>
+            <div class="cvb-stat">
+              <div class="cvb-stat__num">3.6 EF</div>
+              <div class="cvb-stat__label">NVFP4 Inference Compute in a Single Vera Rubin NVL72 Rack</div>
+            </div>
+            <div class="cvb-stat">
+              <div class="cvb-stat__num">5 / 16+</div>
+              <div class="cvb-stat__label">Core Market Platforms &amp; Global Industry Verticals</div>
+            </div>
+          </div>
+
+          <div id="mental-models-grid" class="cards-3"></div>
+        </section>
+
+        <!-- Section 2: All Types of NVIDIA Chips -->
+        <section id="all-chips">
+          <h2>All Types of NVIDIA Chips (7 Silicon Families)</h2>
+          <p class="lead-p">
+            Explore every official NVIDIA chip category with plain-English explanations, key hardware numbers, and click-to-zoom official product images. Filter by chip role or search by name (e.g., <em>Rubin, Blackwell, Grace, BlueField, Jetson</em>).
+          </p>
+
+          <div class="controls-bar">
+            <div class="chip-group" id="chip-filters">
+              <button class="chip-btn active" data-cf="all">All Chips (18)</button>
+              <button class="chip-btn" data-cf="Data Center GPUs">Data Center GPUs</button>
+              <button class="chip-btn" data-cf="CPUs">CPUs</button>
+              <button class="chip-btn" data-cf="Superchips">Superchips</button>
+              <button class="chip-btn" data-cf="DPUs">DPUs</button>
+              <button class="chip-btn" data-cf="Networking & Optics">Networking &amp; Optics</button>
+              <button class="chip-btn" data-cf="Edge & Auto">Edge &amp; Auto</button>
+              <button class="chip-btn" data-cf="Client & Workstation">Client &amp; RTX</button>
+            </div>
+            <input id="chip-search" class="search-box" type="search" placeholder="Search chip, architecture, HBM4..." />
+          </div>
+
+          <div id="chips-grid" class="cards-3"></div>
+        </section>
+
+        <!-- Section 3: All DGX Machines -->
+        <section id="dgx-machines">
+          <h2>All NVIDIA DGX Machines: From Deskside Spark to SuperPOD</h2>
+          <p class="lead-p">
+            <strong>DGX</strong> stands for NVIDIA's flagship turnkey AI supercomputers. Whether a developer needs a quiet box on a desk (<strong>DGX Spark</strong>), a tower beside a workstation (<strong>DGX Station</strong>), an 8-GPU corporate server (<strong>DGX B200 / B300 / Rubin NVL8</strong>), or a full liquid-cooled rack (<strong>GB200 / GB300 / Vera Rubin NVL72</strong>), this catalog covers the entire lineage.
+          </p>
+
+          <div class="controls-bar">
+            <div class="chip-group" id="dgx-filters">
+              <button class="chip-btn active" data-df="all">All DGX Systems</button>
+              <button class="chip-btn" data-df="Deskside / Personal">Deskside / Personal</button>
+              <button class="chip-btn" data-df="8-GPU Rack Servers">8-GPU Rack Servers</button>
+              <button class="chip-btn" data-df="NVL72 Rack-Scale">NVL72 &amp; SuperPOD</button>
+              <button class="chip-btn" data-df="Legacy Pioneers">Historical Lineage</button>
+            </div>
+            <input id="dgx-search" class="search-box" type="search" placeholder="Search DGX Spark, B300, NVL72..." />
+          </div>
+
+          <div id="dgx-grid" class="cards-2"></div>
+
+          <h3 style="margin:28px 0 12px;color:var(--ink-strong);font-size:20px;">Side-by-Side DGX Architecture Comparison Table</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th>Form Factor</th>
+                  <th>Core Silicon</th>
+                  <th>Total Memory</th>
+                  <th>Peak AI Compute</th>
+                  <th>Primary Use Case</th>
+                </tr>
+              </thead>
+              <tbody id="dgx-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Section 4: Latest 2025-2026 Innovations -->
+        <section id="innovations">
+          <h2>Latest 2025–2026 NVIDIA Innovations</h2>
+          <p class="lead-p">
+            Six foundational breakthroughs reshaping AI infrastructure between 2025 and 2026—from <strong>Vera Rubin extreme codesign</strong> and <strong>native FP4 math</strong> to <strong>Co-Packaged Silicon Photonics</strong> and <strong>Physical AI robotics</strong>.
+          </p>
+
+          <div class="controls-bar">
+            <div class="chip-group" id="inn-filters">
+              <button class="chip-btn active" data-inf="all">All Innovations</button>
+              <button class="chip-btn" data-inf="Silicon & Architectures">Silicon &amp; Architectures</button>
+              <button class="chip-btn" data-inf="Rack-Scale & Cooling">Rack-Scale &amp; Cooling</button>
+              <button class="chip-btn" data-inf="Photonics & Networking">Photonics &amp; Networking</button>
+              <button class="chip-btn" data-inf="Physical & Edge AI">Physical &amp; Edge AI</button>
+            </div>
+          </div>
+
+          <div id="innovations-grid" class="cards-2"></div>
+        </section>
+
+        <!-- Section 5: 5 Market Platforms & 16 Industry Verticals -->
+        <section id="verticals">
+          <h2>NVIDIA's 5 Market Platforms &amp; 16+ Industry Verticals</h2>
+          <p class="lead-p">
+            For business and L&amp;D stakeholders: NVIDIA organizes its chip business into <strong>5 Market Platforms</strong> while tailoring its CUDA, NIM, and Omniverse software stacks across <strong>16+ global industry verticals</strong>.
+          </p>
+
+          <div id="platforms-grid" class="cards-3"></div>
+
+          <h3 style="margin:26px 0 12px;color:var(--ink-strong);font-size:20px;">16 Industry Verticals Powered by NVIDIA Chips</h3>
+          <div id="verticals-grid" class="cards-2"></div>
+        </section>
+
+        <!-- Section 6: Interactive System & Chip Recommender -->
+        <section id="finder">
+          <h2>Training Lab: Interactive NVIDIA Machine &amp; Chip Recommender</h2>
+          <p class="lead-p">
+            Use this classroom tool during Global Info Ventures workshops to show teams which NVIDIA hardware matches their exact team size, workload, and facility power/cooling setup.
+          </p>
+
+          <div class="elig-panel">
+            <h3 style="margin-bottom:4px;color:var(--ink-strong);">Configure Your Training / Project Scenario</h3>
+            <p class="muted">Select profile parameters below to generate an instant hardware recommendation with official specs and photo.</p>
+            <div class="elig-inputs">
+              <div class="elig-field">
+                <label for="find-scale">Team / Organization Scale</label>
+                <select id="find-scale">
+                  <option value="individual">Individual Developer / Trainer / Student</option>
+                  <option value="lab">R&amp;D Lab / Small AI Team (5–25 people)</option>
+                  <option value="enterprise">Enterprise Data Center / Corporate AI</option>
+                  <option value="hyperscale">Hyperscaler / Sovereign AI Factory</option>
+                </select>
+              </div>
+              <div class="elig-field">
+                <label for="find-workload">Primary Workload</label>
+                <select id="find-workload">
+                  <option value="llm">LLM Prototyping, RAG &amp; Fine-Tuning</option>
+                  <option value="frontier">Frontier / Trillion-Param Training &amp; Reasoning</option>
+                  <option value="robotics">Robotics, Humanoids &amp; Autonomous Vehicles</option>
+                  <option value="viz">3D Design, CAD &amp; Omniverse Digital Twins</option>
+                </select>
+              </div>
+              <div class="elig-field">
+                <label for="find-env">Facility Environment</label>
+                <select id="find-env">
+                  <option value="desk">Standard Office / Desk Outlet</option>
+                  <option value="air-rack">Air-Cooled Enterprise Server Room</option>
+                  <option value="liquid-dc">Direct Liquid-Cooled AI Data Center</option>
+                  <option value="edge">On-Board Robot / Vehicle / Edge Device</option>
+                </select>
+              </div>
+            </div>
+            <div id="finder-result" class="finder-result"></div>
+          </div>
+        </section>
+
+        <!-- Section 7: Covasant-Style FAQ Accordion -->
+        <section id="faq" class="cvx-faq">
+          <div>
+            <h2 style="margin:0 0 8px;">Trainer &amp; Stakeholder FAQ</h2>
+            <p class="muted">Clear, jargon-free answers to the most common questions asked during Global Info Ventures technology briefings.</p>
+          </div>
+          <div id="faq-list"></div>
+        </section>
+
+        <!-- Section 8: Interactive L&D Knowledge Check Quiz + CTA + Study Checklist -->
+        <section id="quiz">
+          <div class="controls-bar" style="margin-top:24px;">
+            <h2 style="margin:0;">Global Info Ventures L&amp;D Knowledge Check</h2>
+            <span id="quiz-score" class="pill-mini coral">Score: 0 / 8</span>
+          </div>
+          <div id="quiz-container"></div>
+
+          <!-- Covasant Dark Navy CTA Card -->
+          <div class="cvx-cta">
+            <div>
+              <h3>Verify hardware datasheets &amp; architectures directly on NVIDIA's official portal</h3>
+              <p>Access official NVIDIA DGX datasheets, Blackwell &amp; Rubin whitepapers, and Omniverse developer docs for classroom sessions.</p>
+            </div>
+            <a class="cvx-btn" href="https://www.nvidia.com/en-us/data-center/dgx-platform/" target="_blank" rel="noopener noreferrer">Open NVIDIA DGX Portal &rarr;</a>
+          </div>
+
+          <!-- Covasant Royal Navy Training Checklist Card -->
+          <div class="cv-sub">
+            <div>
+              <div class="cv-sub__bars"><span></span><span></span><span></span></div>
+              <div class="cv-sub__title">Save Your Training &amp; Workshop Note</div>
+              <p style="color:#dbeafe;font-size:14px;">Bookmark a module goal or classroom takeaway for your Global Info Ventures cohort (stored locally in your browser).</p>
+            </div>
+            <form id="digest-form" class="cv-sub__form">
+              <div class="cv-sub__input-wrap">
+                <input id="digest-input" type="text" placeholder="e.g. Demo DGX Spark vs GB300 NVL72 in Friday L&D session" required />
+                <button class="cv-sub__submit" type="submit">Save Note</button>
+              </div>
+              <div id="digest-msg" class="cv-sub__msg"></div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </article>
+
+  <!-- Fullscreen Lightbox Modal for Inspecting Official Hardware Images -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Full resolution hardware image viewer">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-bar">
+        <span id="lb-caption">Official NVIDIA Hardware</span>
+        <div class="lb-actions">
+          <a id="lb-source" class="hero-nav-btn" href="#" target="_blank" rel="noopener noreferrer">Official Page &rarr;</a>
+          <button id="lb-close" class="nav-cta" type="button" style="padding:7px 15px;font-size:12px;">Close (Esc)</button>
+        </div>
+      </div>
+      <img id="lb-img" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- Covasant-Style Grid Footer -->
+  <footer class="kl-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+          <img class="brand-badge-icon" src="assets/giv_badge.svg" alt="Global Info Ventures" />
+          <strong style="color:#0a0e1a;">Global Info Ventures · L&amp;D Hub</strong>
+        </div>
+        <p style="font-size:12px;color:#6b7a9e;">
+          Prepared for Training &amp; Development Specialist briefings at Global Info Ventures. All hardware images and product specifications are sourced from official NVIDIA documentation (2025–2026).
+        </p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Official Chips</h4>
+          <a href="https://www.nvidia.com/en-us/data-center/technologies/rubin/" target="_blank" rel="noopener noreferrer">Vera Rubin Platform</a>
+          <a href="https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/" target="_blank" rel="noopener noreferrer">Blackwell Architecture</a>
+          <a href="https://www.nvidia.com/en-us/data-center/grace-cpu-superchip/" target="_blank" rel="noopener noreferrer">Grace CPU Superchip</a>
+          <a href="https://www.nvidia.com/en-us/networking/products/data-processing-unit/" target="_blank" rel="noopener noreferrer">BlueField DPUs</a>
+        </div>
+        <div class="footer-col">
+          <h4>DGX Systems</h4>
+          <a href="https://www.nvidia.com/en-us/products/workstations/dgx-spark/" target="_blank" rel="noopener noreferrer">DGX Spark</a>
+          <a href="https://www.nvidia.com/en-us/products/workstations/dgx-station/" target="_blank" rel="noopener noreferrer">DGX Station</a>
+          <a href="https://www.nvidia.com/en-us/data-center/dgx-b300/" target="_blank" rel="noopener noreferrer">DGX B300 / B200</a>
+          <a href="https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/" target="_blank" rel="noopener noreferrer">DGX Vera Rubin NVL72</a>
+        </div>
+        <div class="footer-col">
+          <h4>Networking &amp; Edge</h4>
+          <a href="https://www.nvidia.com/en-us/data-center/nvlink/" target="_blank" rel="noopener noreferrer">NVLink &amp; NVSwitch</a>
+          <a href="https://www.nvidia.com/en-us/networking/spectrumx/" target="_blank" rel="noopener noreferrer">Spectrum-X &amp; Photonics</a>
+          <a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/" target="_blank" rel="noopener noreferrer">Jetson AGX Thor</a>
+          <a href="https://www.nvidia.com/en-us/self-driving-cars/in-vehicle-computing/" target="_blank" rel="noopener noreferrer">NVIDIA DRIVE Thor</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span>Global Info Ventures · Training &amp; Development Specialist Knowledge Hub</span>
+      <span>Images: Official NVIDIA Product &amp; Press Archive (nvidia.com)</span>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+{
+  "dgx_spark": {
+    "file": "assets/dgx_spark.jpg",
+    "source_page": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/dgx-spark/nvidia-dgx-spark-family-og.jpg",
+    "bytes": 53114
+  },
+  "dgx_station": {
+    "file": "assets/dgx_station.jpg",
+    "source_page": "https://www.nvidia.com/en-us/products/workstations/dgx-station/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/dgx-station/DGX-station-OG.jpg",
+    "bytes": 130524
+  },
+  "dgx_b200": {
+    "file": "assets/dgx_b200.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-b200/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-b200/dgx-b200-og-1200x630.jpg",
+    "bytes": 44879
+  },
+  "dgx_b300": {
+    "file": "assets/dgx_b300.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-b300/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-b300/dgx-b300-og.jpg",
+    "bytes": 64916
+  },
+  "dgx_gb200": {
+    "file": "assets/dgx_gb200.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-gb200/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-superpod-gb200/dgx-superpod-with-dgx-gb200-systems-og-1200x630.jpg",
+    "bytes": 251974
+  },
+  "dgx_gb300": {
+    "file": "assets/dgx_gb300.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-gb300/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-gb300/dgx-gb300-og.jpg",
+    "bytes": 48492
+  },
+  "dgx_h100": {
+    "file": "assets/dgx_h100.jpg",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcs22/dgx-h100/nvidia-dgx-h100-og.jpg",
+    "bytes": 111145
+  },
+  "dgx_a100": {
+    "file": "assets/dgx_a100.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-a100/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-platform/73466-dgx-platform-og.jpg",
+    "bytes": 190124
+  },
+  "dgx_superpod": {
+    "file": "assets/dgx_superpod.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-superpod/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcs22/dgx-superpod/dgx-superpod-1-og.jpg",
+    "bytes": 113561
+  },
+  "vera_rubin": {
+    "file": "assets/vera_rubin.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/technologies/rubin/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/technologies/rubin/nvidia-rubin-platform-og.jpg",
+    "bytes": 79686
+  },
+  "dgx_vera_rubin_nvl72": {
+    "file": "assets/dgx_vera_rubin_nvl72.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-vera-rubin-nvl72/nvidia-dgx-vera-rubin-nvl72-og.jpg",
+    "bytes": 424314
+  },
+  "blackwell_arch": {
+    "file": "assets/blackwell_arch.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/technologies/blackwell-architecture/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/technologies/blackwell-architecture/nvidia-blackwell-architecture-og.jpg",
+    "bytes": 70862
+  },
+  "hopper_h200": {
+    "file": "assets/hopper_h200.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/h200/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/h200/h200-tensor-og.jpg",
+    "bytes": 74955
+  },
+  "grace_cpu": {
+    "file": "assets/grace_cpu.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/grace-cpu-superchip/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/grace-cpu-superchip/grace-cpu-superchip-og.jpg",
+    "bytes": 165917
+  },
+  "grace_hopper": {
+    "file": "assets/grace_hopper.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/grace-hopper-superchip/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/grace-hopper-superchip/grace-hopper-og-100.jpg",
+    "bytes": 265410
+  },
+  "bluefield_dpu": {
+    "file": "assets/bluefield_dpu.jpg",
+    "source_page": "https://www.nvidia.com/en-us/networking/products/data-processing-unit/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/networking/data-processing-unit/new/nvidia-bluefield-platform-og.jpg",
+    "bytes": 55655
+  },
+  "spectrum_x": {
+    "file": "assets/spectrum_x.jpg",
+    "source_page": "https://www.nvidia.com/en-us/networking/spectrumx/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/networking/spectrumx/spectrum-x-og-2.jpg",
+    "bytes": 77663
+  },
+  "quantum_infiniband": {
+    "file": "assets/quantum_infiniband.jpg",
+    "source_page": "https://www.nvidia.com/en-us/networking/quantum2/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/networking/ndr-technology/ndr-1200x630-og.jpg",
+    "bytes": 126953
+  },
+  "jetson_thor": {
+    "file": "assets/jetson_thor.jpg",
+    "source_page": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/autonomous-machines/embedded-systems/jetson-thor/jetson-agx-thor-devkit-og.jpg",
+    "bytes": 126743
+  },
+  "drive_thor": {
+    "file": "assets/drive_thor.jpg",
+    "source_page": "https://www.nvidia.com/en-us/self-driving-cars/in-vehicle-computing/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/solutions/autonomous-vehicles/level-4-vehicle-platform-ai-autonomy.jpg",
+    "bytes": 222006
+  },
+  "geforce_rtx_50": {
+    "file": "assets/geforce_rtx_50.jpg",
+    "source_page": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/graphic-cards/50-series/geforce-rtx-50series-og-1200x630.jpg",
+    "bytes": 168008
+  },
+  "nvlink": {
+    "file": "assets/nvlink.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/nvlink/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/nvlink/nvidia-nvlink-switch-og.jpg",
+    "bytes": 1213943
+  },
+  "dgx_rubin_nvl8": {
+    "file": "assets/dgx_rubin_nvl8.jpg",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/dgx-rubin-nvl8/dgx-rubin-nvl8-bm-lg580-offset-left-d.jpg",
+    "bytes": 45573
+  },
+  "a100_gpu": {
+    "file": "assets/a100_gpu.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/a100/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/a100/nvidia-a100-80-gb-og-social-1200x630.jpg",
+    "bytes": 85323
+  },
+  "h100_gpu": {
+    "file": "assets/h100_gpu.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/h100/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcs22/data-center/h100/h100-og.jpg",
+    "bytes": 121343
+  },
+  "rtx_workstations": {
+    "file": "assets/rtx_workstations.jpg",
+    "source_page": "https://www.nvidia.com/en-us/products/workstations/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/products/workstations/nvidia-rtx-overview-og-1200x630.jpg",
+    "bytes": 117297
+  },
+  "jetson_orin": {
+    "file": "assets/jetson_orin.jpg",
+    "source_page": "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/gtcf22/embedded-systems/jetson-orin/nvidia-jetson-orin-og.jpg",
+    "bytes": 82214
+  },
+  "gb200_nvl72": {
+    "file": "assets/gb200_nvl72.jpg",
+    "source_page": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+    "image_url": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/gb200-superchip/gb200-nvl72-og.jpg",
+    "bytes": 48152
+  }
+}
